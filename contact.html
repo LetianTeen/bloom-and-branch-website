@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=devicewidth, initialscale=1.0">
+    <title>Bloom & Branch Floral Design | Contact & Inquiries</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Contact & Event Booking</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <p>Please fill out this consultation form to tell us about your event, workshop signup or flower subscription request. We will reply to messages within 24 business hours.</p>
+            <form action="submitinquiry.html" method="post">
+                <fieldset>
+                    <legend>Client Contact Details</legend>
+                    <p>
+                        <label for="fullname">Full Name (Required):</label><br>
+                        <input type="text" id="fullname" name="fullname" required placeholder="Jane Doe">
+                    </p>
+                    <p>
+                        <label for="emailaddress">Email Address (Required):</label><br>
+                        <input type="email" id="emailaddress" name="emailaddress" required placeholder="jane@example.com">
+                    </p>
+                    <p>
+                        <label for="phonenumber">Phone Number (Required, 10 digits):</label><br>
+                        <input type="tel" id="phonenumber" name="phonenumber" pattern="[09]{3}[09]{3}[09]{4}" placeholder="5551234567" required>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Event & Service Preferences</legend>
+                    <p>
+                        <label for="servicetype">Service Requested:</label><br>
+                        <select id="servicetype" name="servicetype" required>
+                            <option value="">-- Please select a service --</option>
+                            <option value="wedding">FullService Wedding Florals</option>
+                            <option value="subscription">Home / Corporate Subscription</option>
+                            <option value="workshop">Weekend Floral Workshop</option>
+                            <option value="custom">Custom Arrangement</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="eventdate">Estimated Event Date:</label><br>
+                        <input type="date" id="eventdate" name="eventdate">
+                    </p>
+                    <p>
+                        <label for="projectdetails">Project Description and Color Palette:</label><br>
+                        <textarea id="projectdetails" name="projectdetails" rows="5" cols="40" placeholder="Tell us your theme, guest count or flower preferences..."></textarea>
+                    </p>
+                </fieldset>
+                <p>
+                    <button type="submit">Submit Consultation Request</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Bloom & Branch Floral Design. All rights reserved.</p>
+        <p>124 Blossom Lane, Suite A | Phone: (555) 2345678</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

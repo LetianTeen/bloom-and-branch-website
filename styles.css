@@ -1,0 +1,140 @@
+/* Mobile‑First Base Styles (手机默认样式) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #F9F8F6;
+    color: #222222;
+    line-height: 1.6;
+    padding: 1rem;
+}
+
+h1, h2, h3, legend {
+    font-family: Georgia, serif;
+    color: #2D4A22;
+    margin-bottom: 0.8rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-top: 0.5rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+header {
+    margin-bottom: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column; /* 手机垂直堆叠导航 */
+    gap: 0.6rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2D4A22;
+    padding: 0.4rem 0;
+}
+
+nav a:hover {
+    color: #D48C70;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+article {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+}
+
+img, picture img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+figure {
+    margin-bottom: 1.2rem;
+}
+
+figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+}
+
+/* Form 表单样式 */
+fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    margin-bottom: 1.2rem;
+    border-radius: 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    font-family: inherit;
+}
+
+button {
+    background-color: #2D4A22;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+/* Media Query 大屏 >=768px */
+@media (min-width: 768px) {
+    nav ul {
+        flex-direction: row; /* 导航切换水平横向 */
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    /* services页面卡片多栏布局 */
+    section.service-cards {
+        display: flex;
+        gap: 1.2rem;
+    }
+    section.service-cards article {
+        flex: 1;
+    }
+
+    body {
+        padding: 2rem;
+    }
+}
